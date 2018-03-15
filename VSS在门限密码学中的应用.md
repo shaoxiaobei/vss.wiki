@@ -19,9 +19,9 @@
 
 [5] [基于ECC的无可信中心的组密钥生成协议](http://www.cqvip.com/qk/95200x/200906/29798139.html)
 
-[5] 对[2]中的分布式密钥生成做出改进，使用了Feldman-VSS和Pedersen-VSS.
+[6] 对[2]中的分布式密钥生成做出改进，使用了Feldman-VSS和Pedersen-VSS.
 
-[6] 分布式的产生RSA体制的密钥对
+[7] 分布式的产生RSA体制的密钥对
 # 在门限签名中的应用
 [1] RSA签字的门限实现
 
